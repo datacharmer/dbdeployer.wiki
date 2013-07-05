@@ -1,4 +1,5 @@
 ![DBdeployer](http://3.bp.blogspot.com/-AGFSjO6hTOQ/Uda8UJJEcGI/AAAAAAAABdc/AZyELZCZSi4/s287/DBdeployer-multi.png)
+
 DBDeployer is a tool that easily installs and helps using MySQL databases, either for testing or production.
 
 ## Why?
@@ -9,3 +10,36 @@ Why do we need such a tool? There are several reasons:
 * When you start using a dedicated deployer, your appetite for usage grows. Soon you realize that you can not only deploy a single server, but a whole bunch of them in replication, and you can play with them all the scenarios that would otherwise require expensive dedicated hosts.
 
 ## What?
+
+What can this deployer do that you can't do on your own?
+Quite a lot, actually:
+* It can install a database server in seconds, without requiring any input from you, other than which source you want to use (from a tarball, a n already installed server, or from the source you have just compiled).
+* It can easily be scripted to allow deployment of more complex or more fine tuned instances;
+* it can install groups of servers in isolation or in replication;
+* it provides, out of the box, dedicated tools that allow you to use your instances without need for remembering abstruse options;
+* it also allows you to deploy remote instances and eventually to connect them in replication.
+
+# How?
+
+Is it difficult to use? Not really.
+
+In its simpler incarnation, it's as easy as
+
+    dbdeployer install mysql-5.6.12-osx10.6-x86_64.tar.gz
+
+(will create a single instance)
+
+Or
+
+    dbdeployer install --replication=3 mysql-5.6.12-osx10.6-x86_64.tar.gz
+
+(will create three instances: 1 master and two slaves in replication)
+
+Or even
+
+    dbdeployer install --host=myremote.com mysql-5.6.12-osx10.6-x86_64.tar.gz
+
+    dbdeployer install --replication=3 \
+       --hosts=myremote1.com,myremote2.com,myremote3.com \
+       mysql-5.6.12-osx10.6-x86_64.tar.gz
+
