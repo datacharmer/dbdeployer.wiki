@@ -43,3 +43,6 @@ Or even
        --hosts=myremote1.com,myremote2.com,myremote3.com \
        mysql-5.6.12-osx10.6-x86_64.tar.gz
 
+## Heritage
+DBdeployer derives from [MySQL Sandbox](http://mysqlsandbox.net). They don't have any code in common, but the principles behind MySQL Sandbox are used for DBdeployer.
+
