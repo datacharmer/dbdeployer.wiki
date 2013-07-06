@@ -25,13 +25,13 @@ Is it difficult to use? Not really.
 
 In its simpler incarnation, it's as easy as
 
-    dbdeployer install mysql-5.6.12-osx10.6-x86_64.tar.gz
+    dbdeployer deploy mysql-5.6.12-osx10.6-x86_64.tar.gz
 
 (will create a single instance)
 
 Or
 
-    dbdeployer install --replication=3 mysql-5.6.12-osx10.6-x86_64.tar.gz
+    dbdeployer deploy --replication=3 mysql-5.6.12-osx10.6-x86_64.tar.gz
 
 (will create three instances: 1 master and two slaves in replication)
 
