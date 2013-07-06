@@ -37,9 +37,9 @@ Or
 
 Or even
 
-    dbdeployer install --host=myremote.com mysql-5.6.12-osx10.6-x86_64.tar.gz
+    dbdeployer deploy --host=myremote.com mysql-5.6.12-osx10.6-x86_64.tar.gz
 
-    dbdeployer install --replication=3 \
+    dbdeployer deploy --replication=3 \
        --hosts=myremote1.com,myremote2.com,myremote3.com \
        mysql-5.6.12-osx10.6-x86_64.tar.gz
 
