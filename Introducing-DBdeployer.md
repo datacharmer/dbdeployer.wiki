@@ -25,21 +25,21 @@ Is it difficult to use? Not really.
 
 In its simpler incarnation, it's as easy as
 
-    dbdeployer deploy mysql-5.6.12-osx10.6-x86_64.tar.gz
+    dbdeployer make-single mysql-5.6.12-osx10.6-x86_64.tar.gz
 
 (will create a single instance)
 
 Or
 
-    dbdeployer deploy --replication=3 mysql-5.6.12-osx10.6-x86_64.tar.gz
+    dbdeployer make-replication mysql-5.6.12-osx10.6-x86_64.tar.gz
 
 (will create three instances: 1 master and two slaves in replication)
 
 Or even
 
-    dbdeployer deploy --host=myremote.com mysql-5.6.12-osx10.6-x86_64.tar.gz
+    dbdeployer make-remote --host=myremote.com mysql-5.6.12-osx10.6-x86_64.tar.gz
 
-    dbdeployer deploy --replication=3 \
+    dbdeployer make-remote-replication \
        --hosts=myremote1.com,myremote2.com,myremote3.com \
        mysql-5.6.12-osx10.6-x86_64.tar.gz
 
