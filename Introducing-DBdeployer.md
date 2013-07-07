@@ -25,24 +25,49 @@ Is it difficult to use? Not really.
 
 In its simpler incarnation, it's as easy as
 
-    dbdeployer make-single mysql-5.6.12-osx10.6-x86_64.tar.gz
+    dbdeployer single mysql-5.6.12-osx10.6-x86_64.tar.gz
 
 (will create a single instance)
 
 Or
-
-    dbdeployer make-replication mysql-5.6.12-osx10.6-x86_64.tar.gz
+    dbdeployer replication mysql-5.6.12-osx10.6-x86_64.tar.gz
 
 (will create three instances: 1 master and two slaves in replication)
 
 Or even
 
-    dbdeployer make-remote --host=myremote.com mysql-5.6.12-osx10.6-x86_64.tar.gz
+    dbdeployer --remote=myremote.com single mysql-5.6.12-osx10.6-x86_64.tar.gz
 
-    dbdeployer make-remote-replication \
-       --hosts=myremote1.com,myremote2.com,myremote3.com \
+    dbdeployer --remote=myremote1.com,myremote2.com,myremote3.com replication \
        mysql-5.6.12-osx10.6-x86_64.tar.gz
+
+## Sample interface
+
+    $ dbdeployer
+    NAME
+    dbdeployer - installs single and composite MySQL instances
+
+    SYNOPSIS
+    dbdeployer [global options] command [command options] [arguments...]
+
+    VERSION
+    0.0.1
+
+    GLOBAL OPTIONS
+    --help                - Show this message
+    --hosts=hostname list - Install on one or more remote hosts (default: localhost)
+    -s, --[no-]sandbox    - Creates a sandboxed or production instance
+    --version             - Display the program version
+
+    COMMANDS
+    check       - Checks if an instance is working correctly
+    clone       - Clone an instance
+    help        - Shows a list of commands or help for one command
+    move        - Move an instance
+    multiple    - Deploys a composite instance of isolated servers
+    remove      - Remove an instance
+    replication - Deploys a composite instance in replication
+    single      - Deploys a single instance
 
 ## Heritage
 DBdeployer derives from [MySQL Sandbox](http://mysqlsandbox.net). They don't have any code in common, but the principles behind MySQL Sandbox are used for DBdeployer.
-
