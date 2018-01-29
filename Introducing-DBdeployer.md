@@ -31,6 +31,7 @@ In its simpler incarnation, it's as easy as
 (will create a single instance)
 
 Or
+
     dbdeployer replication 5.7.21
 
 (will create three instances: 1 master and two slaves in replication)
