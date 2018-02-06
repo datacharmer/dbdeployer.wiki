@@ -25,14 +25,14 @@ Is it difficult to use? Not really.
 
 In its simpler incarnation, it's as easy as
 
-    dbdeployer unpack mysql-5.7.21-linux-glibc2.5-x86_64.tar.gz
-    dbdeployer single 5.7.21
+    $ dbdeployer unpack mysql-5.7.21-linux-glibc2.5-x86_64.tar.gz --unpack-version=5.7.21
+    $ dbdeployer single 5.7.21
 
 (will create a single instance)
 
 Or
 
-    dbdeployer replication 5.7.21
+    $ dbdeployer replication 5.7.21
 
 (will create three instances: 1 master and two slaves in replication)
 
