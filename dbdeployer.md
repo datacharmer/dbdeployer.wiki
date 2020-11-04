@@ -1,3 +1,11 @@
+
+- [Installation](https://github.com/datacharmer/dbdeployer/wiki/Installation)
+- [Loading sample data](https://github.com/datacharmer/dbdeployer/wiki/Loading-sample-data-into-sandboxes)
+- [Initializing the environment](https://github.com/datacharmer/dbdeployer/wiki/Initializing-the-environment)
+- [Updating dbdeployer](https://github.com/datacharmer/dbdeployer/wiki/Updating-dbdeployer)
+- [Main operations](https://github.com/datacharmer/dbdeployer/wiki/Main-operations)
+
+<!--
 See [Introducing Dbdeployer](https://github.com/datacharmer/dbdeployer/blob/master/README.md) for a brief summary of the tool.
 
 See [the development plan](https://github.com/datacharmer/dbdeployer/blob/master/docs/development_plan.md) to see what we're planning to do.
@@ -8,3 +16,4 @@ See [the list of features](https://github.com/datacharmer/dbdeployer/blob/master
 * [Presentation about dbdeployer in English](https://www.slideshare.net/datacharmer/test-complex-database-systems-in-your-laptop-with-dbdeployer)
 
 * [Presentation about dbdeployer in Spanish](https://www.slideshare.net/datacharmer/dbdeployer-128404461)
+-->
