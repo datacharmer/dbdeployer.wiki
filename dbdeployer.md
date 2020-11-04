@@ -4,6 +4,8 @@
 - [Initializing the environment](https://github.com/datacharmer/dbdeployer/wiki/Initializing-the-environment)
 - [Updating dbdeployer](https://github.com/datacharmer/dbdeployer/wiki/Updating-dbdeployer)
 - [Main operations](https://github.com/datacharmer/dbdeployer/wiki/Main-operations)
+- [Database users](https://github.com/datacharmer/dbdeployer/wiki/Database-users)
+- [Database server flavors](https://github.com/datacharmer/dbdeployer/wiki/Database-server-flavors)
 
 WIP
 
