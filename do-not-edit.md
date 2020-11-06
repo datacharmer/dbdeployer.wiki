@@ -1,0 +1,4 @@
+# Do not edit
+
+This wiki is **generated** by processing `./mkwiki/wiki_template.markdown`. Do not edit it directly, as its contents will be overwritten.
+

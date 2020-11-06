@@ -1,24 +1,47 @@
+# dbdeployer
+[DBdeployer](https://github.com/datacharmer/dbdeployer) is a tool that deploys MySQL database servers easily.
+This is a port of [MySQL-Sandbox](https://github.com/datacharmer/mysql-sandbox), originally written in Perl, and re-designed from the ground up in [Go](https://golang.org). See the [features comparison](https://github.com/datacharmer/dbdeployer/blob/master/docs/features.md) for more detail.
 
-- [Installation](https://github.com/datacharmer/dbdeployer/wiki/Installation)
-- [Initializing the environment](https://github.com/datacharmer/dbdeployer/wiki/Initializing-the-environment)
-- [Updating dbdeployer](https://github.com/datacharmer/dbdeployer/wiki/Updating-dbdeployer)
-- [Main operations](https://github.com/datacharmer/dbdeployer/wiki/Main-operations)
-- [Database users](https://github.com/datacharmer/dbdeployer/wiki/Database-users)
-- [Database server flavors](https://github.com/datacharmer/dbdeployer/wiki/Database-server-flavors)
+Documentation updated for version 1.56.0 (06-Nov-2020 09:59 UTC)
 
-- [Loading sample data](https://github.com/datacharmer/dbdeployer/wiki/Loading-sample-data-into-sandboxes)
-
-WIP
-
-<!--
-See [Introducing Dbdeployer](https://github.com/datacharmer/dbdeployer/blob/master/README.md) for a brief summary of the tool.
-
-See [the development plan](https://github.com/datacharmer/dbdeployer/blob/master/docs/development_plan.md) to see what we're planning to do.
-
-See [the list of features](https://github.com/datacharmer/dbdeployer/blob/master/docs/features.md) to see the differences between dbdeployer and MySQL-Sandbox.
-
-
-* [Presentation about dbdeployer in English](https://www.slideshare.net/datacharmer/test-complex-database-systems-in-your-laptop-with-dbdeployer)
-
-* [Presentation about dbdeployer in Spanish](https://www.slideshare.net/datacharmer/dbdeployer-128404461)
--->
+- [Installation](https://github.com/datacharmer/dbdeployer/wiki/installation.md)
+- [Initializing the environment](https://github.com/datacharmer/dbdeployer/wiki/initializing-the-environment.md)
+- [Updating dbdeployer](https://github.com/datacharmer/dbdeployer/wiki/updating-dbdeployer.md)
+- [Main operations](https://github.com/datacharmer/dbdeployer/wiki/main-operations.md)
+- [Database users](https://github.com/datacharmer/dbdeployer/wiki/database-users.md)
+- [Database server flavors](https://github.com/datacharmer/dbdeployer/wiki/database-server-flavors.md)
+- [Getting remote tarballs](https://github.com/datacharmer/dbdeployer/wiki/getting-remote-tarballs.md)
+- [Practical examples](https://github.com/datacharmer/dbdeployer/wiki/practical-examples.md)
+- [Standard and non-standard basedir names](https://github.com/datacharmer/dbdeployer/wiki/standard-and-non-standard-basedir-names.md)
+- [Using short version numbers](https://github.com/datacharmer/dbdeployer/wiki/using-short-version-numbers.md)
+- [Multiple sandboxes, same version and type](https://github.com/datacharmer/dbdeployer/wiki/multiple-sandboxes,-same-version-and-type.md)
+- [Using the direct path to the expanded tarball](https://github.com/datacharmer/dbdeployer/wiki/using-the-direct-path-to-the-expanded-tarball.md)
+- [Ports management](https://github.com/datacharmer/dbdeployer/wiki/ports-management.md)
+- [Concurrent deployment and deletion](https://github.com/datacharmer/dbdeployer/wiki/concurrent-deployment-and-deletion.md)
+- [Replication topologies](https://github.com/datacharmer/dbdeployer/wiki/replication-topologies.md)
+- [Skip server start](https://github.com/datacharmer/dbdeployer/wiki/skip-server-start.md)
+- [MySQL Document store, mysqlsh, and defaults.](https://github.com/datacharmer/dbdeployer/wiki/mysql-document-store,-mysqlsh,-and-defaults..md)
+- [Installing MySQL shell](https://github.com/datacharmer/dbdeployer/wiki/installing-mysql-shell.md)
+- [Database logs management.](https://github.com/datacharmer/dbdeployer/wiki/database-logs-management..md)
+- [dbdeployer operations logging](https://github.com/datacharmer/dbdeployer/wiki/dbdeployer-operations-logging.md)
+- [Sandbox customization](https://github.com/datacharmer/dbdeployer/wiki/sandbox-customization.md)
+- [Sandbox management](https://github.com/datacharmer/dbdeployer/wiki/sandbox-management.md)
+- [Sandbox macro operations](https://github.com/datacharmer/dbdeployer/wiki/sandbox-macro-operations.md)
+- [Default sandbox](https://github.com/datacharmer/dbdeployer/wiki/default-sandbox.md)
+- [Using the latest sandbox](https://github.com/datacharmer/dbdeployer/wiki/using-the-latest-sandbox.md)
+- [Sandbox upgrade](https://github.com/datacharmer/dbdeployer/wiki/sandbox-upgrade.md)
+- [Dedicated admin address](https://github.com/datacharmer/dbdeployer/wiki/dedicated-admin-address.md)
+- [Loading sample data into sandboxes](https://github.com/datacharmer/dbdeployer/wiki/loading-sample-data-into-sandboxes.md)
+- [Running sysbench](https://github.com/datacharmer/dbdeployer/wiki/running-sysbench.md)
+- [Obtaining sandbox metadata](https://github.com/datacharmer/dbdeployer/wiki/obtaining-sandbox-metadata.md)
+- [Replication between sandboxes](https://github.com/datacharmer/dbdeployer/wiki/replication-between-sandboxes.md)
+- [Using dbdeployer in scripts](https://github.com/datacharmer/dbdeployer/wiki/using-dbdeployer-in-scripts.md)
+- [Importing databases into sandboxes](https://github.com/datacharmer/dbdeployer/wiki/importing-databases-into-sandboxes.md)
+- [Cloning databases](https://github.com/datacharmer/dbdeployer/wiki/cloning-databases.md)
+- [Compiling dbdeployer](https://github.com/datacharmer/dbdeployer/wiki/compiling-dbdeployer.md)
+- [Generating additional documentation](https://github.com/datacharmer/dbdeployer/wiki/generating-additional-documentation.md)
+- [Command line completion](https://github.com/datacharmer/dbdeployer/wiki/command-line-completion.md)
+- [Using dbdeployer source for other projects](https://github.com/datacharmer/dbdeployer/wiki/using-dbdeployer-source-for-other-projects.md)
+- [Exporting dbdeployer structure](https://github.com/datacharmer/dbdeployer/wiki/exporting-dbdeployer-structure.md)
+- [Semantic versioning](https://github.com/datacharmer/dbdeployer/wiki/semantic-versioning.md)
+- [Do not edit](https://github.com/datacharmer/dbdeployer/wiki/do-not-edit.md)

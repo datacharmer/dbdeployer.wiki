@@ -23,9 +23,9 @@ For example:
 # dbdeployer deploy single 5.7
 # 5.7 => 5.7.27
 error while filling the sandbox definition: missing libraries will prevent MySQL from deploying correctly
-client (/root/opt/mysql/5.7.27/bin/mysql): [    libncurses.so.5 => not found    libtinfo.so.5 => not found]
+client (/root/opt/mysql/5.7.27/bin/mysql): [	libncurses.so.5 => not found 	libtinfo.so.5 => not found]
 
-server (/root/opt/mysql/5.7.27/bin/mysqld): [   libaio.so.1 => not found    libnuma.so.1 => not found]
+server (/root/opt/mysql/5.7.27/bin/mysqld): [	libaio.so.1 => not found 	libnuma.so.1 => not found]
 global: [libaio libnuma]
 
 Use --skip-library-check to skip this check
@@ -33,3 +33,5 @@ Use --skip-library-check to skip this check
 
 If you use `--skip-library-check`, the above check won't be performed, and the deployment may fail and leave you with an incomplete sandbox.
 Skipping the check may be justified when deploying a very old version of MySQL (4.1, 5.0, 5.1)
+
+

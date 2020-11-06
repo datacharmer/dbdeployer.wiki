@@ -3,6 +3,8 @@
 (See this ASCIIcast for a demo of its operations.)
 [![asciicast](https://asciinema.org/a/165707.png)](https://asciinema.org/a/165707)
 
+## Overview 
+
 With dbdeployer, you can deploy a single sandbox, or many sandboxes  at once, with or without replication.
 
 The main command is ``deploy`` with its subcommands ``single``, ``replication``, and ``multiple``, which work with MySQL tarball that have been unpacked into the _sandbox-binary_ directory (by default, $HOME/opt/mysql.)
@@ -70,6 +72,8 @@ The program doesn't have any dependencies. Everything is included in the binary.
 The flags listed in the main screen can be used with any commands.
 The flags ``--my-cnf-options`` and ``--init-options`` can be used several times.
 
+## Unpack
+
 If you don't have any tarballs installed in your system, you should first ``unpack`` it (see an example above).
 
     $ dbdeployer unpack -h
@@ -109,6 +113,8 @@ If you don't have any tarballs installed in your system, you should first ``unpa
           --verbosity int           Level of verbosity during unpack (0=none, 2=maximum) (default 1)
     
     
+
+## Deploy single
 
 The easiest command is ``deploy single``, which installs a single sandbox.
 
@@ -205,6 +211,8 @@ The easiest command is ``deploy single``, which installs a single sandbox.
     
     
 
+## Deploy multiple
+
 If you want more than one sandbox of the same version, without any replication relationship, use the ``deploy multiple`` command with an optional ``--nodes`` flag (default: 3).
 
     $ dbdeployer deploy multiple -h
@@ -227,6 +235,8 @@ If you want more than one sandbox of the same version, without any replication r
       -n, --nodes int   How many nodes will be installed (default 3)
     
     
+
+## Deploy replication
 
 The ``deploy replication`` command will install a master and two or more slaves, with replication started. You can change the topology to *group* and get three nodes in peer replication, or compose multi-source topologies with *all-masters* or *fan-in*.
 
@@ -278,3 +288,4 @@ The ``deploy replication`` command will install a master and two or more slaves,
     
 
 As of version 1.21.0, you can use Percona Xtradb Cluster tarballs to deploy replication of type *pxc*. This deployment only works on Linux.
+

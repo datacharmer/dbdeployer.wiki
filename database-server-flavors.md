@@ -25,3 +25,4 @@ $ dbdeployer admin capabilities percona
 $ dbdeployer admin capabilities mysql 5.7.11
 $ dbdeployer admin capabilities mysql 5.7.13
 ```
+
