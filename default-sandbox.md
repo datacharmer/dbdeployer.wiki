@@ -1,4 +1,5 @@
 # Default sandbox
+[[HOME](https://github.com/datacharmer/dbdeployer/wiki)]
 
 You can set a default sandbox using the command `dbdeployer admin set-default sandbox_name`
 

@@ -1,4 +1,5 @@
 # Installing MySQL shell
+[[HOME](https://github.com/datacharmer/dbdeployer/wiki)]
 
 The MySQL shell is distributed as a tarball. You can install it within the server binaries directory, using dbdeployer (as of version 1.9.0.)
 

@@ -1,4 +1,5 @@
 # Using dbdeployer in scripts
+[[HOME](https://github.com/datacharmer/dbdeployer/wiki)]
 
 dbdeployer has been designed to simplify automated operations. Using it in scripts is easy, as shown in the [cookbook examples](#Practical-examples).
 In addition to run operations on sandboxes, dbdeployer can also provide information about the environment in a way that is suitable for scripting.

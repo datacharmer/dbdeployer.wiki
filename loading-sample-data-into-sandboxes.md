@@ -1,4 +1,5 @@
 # Loading sample data into sandboxes
+[[HOME](https://github.com/datacharmer/dbdeployer/wiki)]
 
 The command `data-load` manages the loading of sample databases into a sandbox. (Available since 1.56.0)
 It has the following sub-commands:

@@ -1,4 +1,5 @@
 # Compiling dbdeployer
+[[HOME](https://github.com/datacharmer/dbdeployer/wiki)]
 
 Should you need to compile your own binaries for dbdeployer, follow these steps:
 

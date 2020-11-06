@@ -1,4 +1,5 @@
 # Updating dbdeployer
+[[HOME](https://github.com/datacharmer/dbdeployer/wiki)]
 
 Starting with version 1.36.0, dbdeployer is able to update itself by getting the newest release from GitHub.
 

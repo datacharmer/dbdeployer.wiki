@@ -1,4 +1,5 @@
 # Main operations
+[[HOME](https://github.com/datacharmer/dbdeployer/wiki)]
 
 (See this ASCIIcast for a demo of its operations.)
 [![asciicast](https://asciinema.org/a/165707.png)](https://asciinema.org/a/165707)

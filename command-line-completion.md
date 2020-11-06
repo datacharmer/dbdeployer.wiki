@@ -1,4 +1,5 @@
 # Command line completion
+[[HOME](https://github.com/datacharmer/dbdeployer/wiki)]
 
 There is a file ``./docs/dbdeployer_completion.sh``, which is automatically generated with dbdeployer API documentation. If you want to use bash completion on the command line, copy the file to the bash completion directory. For example:
 

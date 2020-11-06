@@ -1,4 +1,5 @@
 # Initializing the environment
+[[HOME](https://github.com/datacharmer/dbdeployer/wiki)]
 
 Immediately after installing dbdeployer, you can get the environment ready for operations using the command
 

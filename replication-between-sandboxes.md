@@ -1,4 +1,5 @@
 # Replication between sandboxes
+[[HOME](https://github.com/datacharmer/dbdeployer/wiki)]
 
 Every sandbox (created by dbdeployer 1.26.0+) includes a script called `replicate_from`, which allows replication from another sandbox, provided that both sandboxes are well configured to start replication.
 

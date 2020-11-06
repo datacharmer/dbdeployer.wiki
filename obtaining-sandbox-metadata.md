@@ -1,4 +1,5 @@
 # Obtaining sandbox metadata
+[[HOME](https://github.com/datacharmer/dbdeployer/wiki)]
 
 As of version 1.26.0, dbdeployer creates a `metadata` script in every single sandbox. Using this script, we can get quick information about the sandbox, even if the database server is not running.
 

@@ -1,4 +1,5 @@
 # dbdeployer operations logging
+[[HOME](https://github.com/datacharmer/dbdeployer/wiki)]
 
 In addition to enabling database logs, you can also have logs of the operations performed by dbdeployer when building and activating sandboxes.
 The logs are disabled by default. You can enable them for a given operation using ``--log-sb-operations``. When the logs are enabled, dbdeployer will create one or more log files in a directory under ``$HOME/sandboxes/logs``.

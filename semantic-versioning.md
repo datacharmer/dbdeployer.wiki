@@ -1,4 +1,5 @@
 # Semantic versioning
+[[HOME](https://github.com/datacharmer/dbdeployer/wiki)]
 
 As of version 1.0.0, dbdeployer adheres to the principles of [semantic versioning](https://semver.org/). A version number is made of Major, Minor, and Revision. When changes are applied, the following happens:
 

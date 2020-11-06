@@ -1,4 +1,5 @@
 # Database server flavors
+[[HOME](https://github.com/datacharmer/dbdeployer/wiki)]
 
 Before version 1.19.0, dbdeployer assumed that it was dealing to some version of MySQL, using the version to decide which features it would support. In version 1.19.0 dbdeployer started using the concept of **capabilities**, which is a combination of server **flavor** + a version. Some flavors currently supported are
 

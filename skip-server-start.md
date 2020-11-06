@@ -1,4 +1,5 @@
 # Skip server start
+[[HOME](https://github.com/datacharmer/dbdeployer/wiki)]
 
 By default, when sandboxes are deployed, the servers start and additional operations to complete the topology are executed automatically. It is possible to skip the server start, using the ``--skip-start`` option. When this option is used, the server is initialized, but not started. Consequently, the default users are not created, and the database, when started manually, is only accessible with user ``root`` without password.
 

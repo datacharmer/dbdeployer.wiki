@@ -1,4 +1,5 @@
 # Installation
+[[HOME](https://github.com/datacharmer/dbdeployer/wiki)]
 
 The installation is simple, as the only thing you will need is a binary executable for your operating system.
 Get the one for your O.S. from [dbdeployer releases](https://github.com/datacharmer/dbdeployer/releases) and place it in a directory in your $PATH.

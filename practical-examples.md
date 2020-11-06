@@ -1,4 +1,5 @@
 # Practical examples
+[[HOME](https://github.com/datacharmer/dbdeployer/wiki)]
 
 Several examples of dbdeployer usages are avaibale with the command ``dbdeployer cookbook``
 

@@ -1,4 +1,5 @@
 # Using short version numbers
+[[HOME](https://github.com/datacharmer/dbdeployer/wiki)]
 
 You can use, instead of a full version number (e.g. ``8.0.11``,) a short one, such as ``8.0``. This shortcut works starting with version 1.6.0.
 When you invoke dbdeployer with a short number, it will look for the highest revision number within that version, and use it for deployment.
