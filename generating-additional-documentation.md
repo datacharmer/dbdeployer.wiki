@@ -4,10 +4,10 @@
 Between this file and [the API API list](https://github.com/datacharmer/dbdeployer/blob/master/docs/API/API-1.1.md), you have all the existing documentation for dbdeployer.
 Should you need additional formats, though, dbdeployer is able to generate them on-the-fly. Tou will need the docs-enabled binaries: in the distribution list, you will find:
 
-* dbdeployer-1.56.0-docs.linux.tar.gz
-* dbdeployer-1.56.0-docs.osx.tar.gz
-* dbdeployer-1.56.0.linux.tar.gz
-* dbdeployer-1.56.0.osx.tar.gz
+* dbdeployer-1.57.0-docs.linux.tar.gz
+* dbdeployer-1.57.0-docs.osx.tar.gz
+* dbdeployer-1.57.0.linux.tar.gz
+* dbdeployer-1.57.0.osx.tar.gz
 
 The executables containing ``-docs`` in their name have the same capabilities of the regular ones, but in addition they can run the *hidden* command ``tree``, with alias ``docs``.
 
