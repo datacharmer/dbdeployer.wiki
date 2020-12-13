@@ -26,7 +26,7 @@ For example:
 The program doesn't have any dependencies. Everything is included in the binary. Calling *dbdeployer* without arguments or with ``--help`` will show the main help screen.
 
     $ dbdeployer --version
-    dbdeployer version 1.57.0
+    dbdeployer version 1.58.0
     
 
     $ dbdeployer -h
@@ -289,4 +289,58 @@ The ``deploy replication`` command will install a master and two or more slaves,
     
 
 As of version 1.21.0, you can use Percona Xtradb Cluster tarballs to deploy replication of type *pxc*. This deployment only works on Linux.
+
+## Re-deploy a sandbox
+
+If you run a deploy statement a second time, the command will fail, because the sandbox exists already. To overcome the restriction, you can repeat the operation with the option `--force`.
+
+```
+$ dbdeployer deploy  single 8.0
+# 8.0 => 8.0.22
+Database installed in $HOME/sandboxes/msb_8_0_22
+run 'dbdeployer usage single' for basic instructions'
+. sandbox server started
+
+$ dbdeployer deploy  single 8.0
+# 8.0 => 8.0.22
+error creating sandbox: 'check directory directory $HOME/sandboxes/msb_8_0_22 already exists. Use --force to override'
+
+$ dbdeployer deploy  single 8.0 --force
+# 8.0 => 8.0.22
+Overwriting directory $HOME/sandboxes/msb_8_0_22
+stop $HOME/sandboxes/msb_8_0_22
+Database installed in $HOME/sandboxes/msb_8_0_22
+run 'dbdeployer usage single' for basic instructions'
+. sandbox server started
+```
+
+For a quicker reset, all single sandboxes have a command `wipe_and_restart`. The replication sandboxes (except NDB and PXC) have a command `wipe_and_restart_all`.
+Running such command will delete the data directory in all nodes, and re-create them.
+
+```
+$ ~/sandboxes/msb_8_0_22/wipe_and_restart
+Terminating the server immediately --- kill -9 72889
+[...]
+Database installed in /home/gmax/sandboxes/msb_8_0_22
+. sandbox server started
+
+$ ~/sandboxes/rsandbox_8_0_22/wipe_and_restart_all
+# executing 'send_kill' on /home/gmax/sandboxes/rsandbox_8_0_22
+[...]
+Database installed in /home/gmax/sandboxes/rsandbox_8_0_22/master
+[...]
+Database installed in /home/gmax/sandboxes/rsandbox_8_0_22/node1
+[...]
+Database installed in /home/gmax/sandboxes/rsandbox_8_0_22/node2
+[...]
+# executing 'start' on /home/gmax/sandboxes/rsandbox_8_0_22
+executing 'start' on master
+. sandbox server started
+executing 'start' on slave 1
+. sandbox server started
+executing 'start' on slave 2
+. sandbox server started
+initializing slave 1
+initializing slave 2
+```
 
