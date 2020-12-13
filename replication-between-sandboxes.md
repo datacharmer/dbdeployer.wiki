@@ -107,7 +107,7 @@ $ ~/sandboxes/ndb_ndb8_0_14_1/replicate_from ndb_ndb8_0_14_2
 [...]
 ```
 
-## b. Group replication to group replication. 
+## b. Group replication to group replication
 
 Also here, the only caveat is to ensure uniqueness of server IDs.
 ```

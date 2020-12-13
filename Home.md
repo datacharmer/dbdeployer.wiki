@@ -2,7 +2,7 @@
 [DBdeployer](https://github.com/datacharmer/dbdeployer) is a tool that deploys MySQL database servers easily.
 This is a port of [MySQL-Sandbox](https://github.com/datacharmer/mysql-sandbox), originally written in Perl, and re-designed from the ground up in [Go](https://golang.org). See the [features comparison](https://github.com/datacharmer/dbdeployer/blob/master/docs/features.md) for more detail.
 
-Documentation updated for version 1.58.0 (13-Dec-2020 16:37 UTC)
+Documentation updated for version 1.58.0 (13-Dec-2020 20:55 UTC)
 
 ![Build Status](https://github.com/datacharmer/dbdeployer/workflows/.github/workflows/all_tests.yml/badge.svg)
 
@@ -10,7 +10,7 @@ Documentation updated for version 1.58.0 (13-Dec-2020 16:37 UTC)
 - [Initializing the environment](https://github.com/datacharmer/dbdeployer/wiki/initializing-the-environment)
 - [Updating dbdeployer](https://github.com/datacharmer/dbdeployer/wiki/updating-dbdeployer)
 - [Main operations](https://github.com/datacharmer/dbdeployer/wiki/main-operations)
-    - [Overview ](https://github.com/datacharmer/dbdeployer/wiki/main-operations#overview-)
+    - [Overview](https://github.com/datacharmer/dbdeployer/wiki/main-operations#overview)
     - [Unpack](https://github.com/datacharmer/dbdeployer/wiki/main-operations#unpack)
     - [Deploy single](https://github.com/datacharmer/dbdeployer/wiki/main-operations#deploy-single)
     - [Deploy multiple](https://github.com/datacharmer/dbdeployer/wiki/main-operations#deploy-multiple)
@@ -53,7 +53,7 @@ Documentation updated for version 1.58.0 (13-Dec-2020 16:37 UTC)
 - [Obtaining sandbox metadata](https://github.com/datacharmer/dbdeployer/wiki/obtaining-sandbox-metadata)
 - [Replication between sandboxes](https://github.com/datacharmer/dbdeployer/wiki/replication-between-sandboxes)
     - [a. NDB to NDB](https://github.com/datacharmer/dbdeployer/wiki/replication-between-sandboxes#a.-ndb-to-ndb)
-    - [b. Group replication to group replication. ](https://github.com/datacharmer/dbdeployer/wiki/replication-between-sandboxes#b.-group-replication-to-group-replication.-)
+    - [b. Group replication to group replication](https://github.com/datacharmer/dbdeployer/wiki/replication-between-sandboxes#b.-group-replication-to-group-replication)
     - [c. Master/slave to master/slave.](https://github.com/datacharmer/dbdeployer/wiki/replication-between-sandboxes#c.-master/slave-to-master/slave.)
     - [d. Hibrid replication](https://github.com/datacharmer/dbdeployer/wiki/replication-between-sandboxes#d.-hibrid-replication)
     - [e. Cloning](https://github.com/datacharmer/dbdeployer/wiki/replication-between-sandboxes#e.-cloning)
