@@ -2,11 +2,14 @@
 [DBdeployer](https://github.com/datacharmer/dbdeployer) is a tool that deploys MySQL database servers easily.
 This is a port of [MySQL-Sandbox](https://github.com/datacharmer/mysql-sandbox), originally written in Perl, and re-designed from the ground up in [Go](https://golang.org). See the [features comparison](https://github.com/datacharmer/dbdeployer/blob/master/docs/features.md) for more detail.
 
-Documentation updated for version 1.58.0 (13-Dec-2020 20:55 UTC)
+Documentation updated for version 1.58.2 (20-Dec-2020 14:50 UTC)
 
 ![Build Status](https://github.com/datacharmer/dbdeployer/workflows/.github/workflows/all_tests.yml/badge.svg)
 
 - [Installation](https://github.com/datacharmer/dbdeployer/wiki/installation)
+    - [Manual installation](https://github.com/datacharmer/dbdeployer/wiki/installation#manual-installation)
+    - [Installation via script](https://github.com/datacharmer/dbdeployer/wiki/installation#installation-via-script)
+- [Prerequisites](https://github.com/datacharmer/dbdeployer/wiki/prerequisites)
 - [Initializing the environment](https://github.com/datacharmer/dbdeployer/wiki/initializing-the-environment)
 - [Updating dbdeployer](https://github.com/datacharmer/dbdeployer/wiki/updating-dbdeployer)
 - [Main operations](https://github.com/datacharmer/dbdeployer/wiki/main-operations)
