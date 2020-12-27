@@ -26,3 +26,8 @@ The script will find the latest version, download the corresponding binaries, ch
 $ curl -s https://raw.githubusercontent.com/datacharmer/dbdeployer/master/scripts/dbdeployer-install.sh | bash
 ```
 
+A shortcut is available via the bit.ly service:
+
+```
+$ curl -L -s https://bit.ly/dbdeployer | bash
+```
