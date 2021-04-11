@@ -9,7 +9,7 @@ Get the one for your O.S. from [dbdeployer releases](https://github.com/datachar
 
 For example:
 
-    $ VERSION=1.58.2
+    $ VERSION=1.59.0
     $ OS=linux
     $ origin=https://github.com/datacharmer/dbdeployer/releases/download/v$VERSION
     $ wget $origin/dbdeployer-$VERSION.$OS.tar.gz
@@ -18,6 +18,8 @@ For example:
     $ sudo mv dbdeployer-$VERSION.$OS /usr/local/bin/dbdeployer
 
 ## Installation via script
+
+![installation](https://raw.githubusercontent.com/datacharmer/dbdeployer/master/docs/dbdeployer-installation.gif)
 
 You can download the [installation script](https://raw.githubusercontent.com/datacharmer/dbdeployer/master/scripts/dbdeployer-install.sh), and run it in your computer.
 The script will find the latest version, download the corresponding binaries, check the SHA256 checksum, and - if given privileges - copy the executable to a directory within `$PATH`.
