@@ -21,4 +21,8 @@ Use --skip-library-check to skip this check
 If you use `--skip-library-check`, the above check won't be performed, and the deployment may fail and leave you with an incomplete sandbox.
 Skipping the check may be justified when deploying a very old version of MySQL (4.1, 5.0, 5.1)
 
+Alternatively, you can install the missing prerequisites with the following command:
 
+```
+# sudo apt install libncurses5 libncurses5:i386 libaio1
+```
