@@ -26,7 +26,7 @@ For example:
 The program doesn't have any dependencies. Everything is included in the binary. Calling *dbdeployer* without arguments or with ``--help`` will show the main help screen.
 
     $ dbdeployer --version
-    dbdeployer version 1.59.0
+    dbdeployer version 1.61.0
     
 
     $ dbdeployer -h
@@ -63,7 +63,7 @@ The program doesn't have any dependencies. Everything is included in the binary.
       -h, --help                    help for dbdeployer
           --sandbox-binary string   Binary repository (default "$HOME/opt/mysql")
           --sandbox-home string     Sandbox deployment directory (default "$HOME/sandboxes")
-          --shell-path string       Which shell to use for generated scripts (default "/usr/local/bin/bash")
+          --shell-path string       Path to Bash, used for generated scripts (default "/usr/local/bin/bash")
           --skip-library-check      Skip check for needed libraries (may cause nasty errors)
       -v, --version                 version for dbdeployer
     
@@ -104,6 +104,7 @@ If you don't have any tarballs installed in your system, you should first ``unpa
     	
     
     Flags:
+          --dry-run                 Show unpack operations, but do not run them
           --flavor string           Defines the tarball flavor (MySQL, NDB, Percona Server, etc)
       -h, --help                    help for unpack
           --overwrite               Overwrite the destination directory if already exists

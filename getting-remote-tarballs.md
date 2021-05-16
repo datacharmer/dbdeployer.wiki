@@ -130,6 +130,7 @@ Size:          1.1 GB
       dbdeployer downloads get tarball_name [options] [flags]
     
     Flags:
+          --OS string           Set the OS of the tarball
           --dry-run             Show what would be downloaded, but don't run it
       -h, --help                help for get
           --progress-step int   Progress interval (default 10485760)
@@ -144,6 +145,7 @@ Size:          1.1 GB
     
     Available Commands:
       add            Adds a tarball to the list
+      add-remote     Adds a tarball to the list, by searching MySQL downloads site 
       export         Exports the list of tarballs to a file
       get            Downloads a remote tarball
       get-by-version Downloads a remote tarball
@@ -280,4 +282,10 @@ Downloading mysql-8.0.22-macos10.14-x86_64.tar.gz
 File $PWD/mysql-8.0.22-macos10.14-x86_64.tar.gz downloaded
 No checksum to compare
 ```
+
+### Deprecated
+
+As of version 1.61.0, the option `--guess latest` is deprecated, as the download pattern is not always predictable.
+Instead of it, you should use `dbdeployer downloads add-remote` to include the newest tarballs to the list, and then
+you can download from the enhanced list.
 
