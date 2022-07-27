@@ -10,10 +10,11 @@ With dbdeployer, you can deploy a single sandbox, or many sandboxes  at once, wi
 
 The main command is ``deploy`` with its subcommands ``single``, ``replication``, and ``multiple``, which work with MySQL tarball that have been unpacked into the _sandbox-binary_ directory (by default, $HOME/opt/mysql.)
 
-To use a tarball, you must first run the ``unpack`` command, which will unpack the tarball into the right directory.
+To use a tarball, you must first run the ``get`` then the ``unpack`` commands, which will unpack the tarball into the right directory.
 
 For example:
 
+    $ dbdeployer downloads get mysql-8.0.4-rc-linux-glibc2.12-x86_64.tar.gz    
     $ dbdeployer unpack mysql-8.0.4-rc-linux-glibc2.12-x86_64.tar.gz
     Unpacking tarball mysql-8.0.4-rc-linux-glibc2.12-x86_64.tar.gz to $HOME/opt/mysql/8.0.4
     .........100.........200.........292
