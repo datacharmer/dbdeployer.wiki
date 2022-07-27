@@ -101,7 +101,6 @@ The command "usage" shows how to use the scripts that were installed with each s
     sa1, sa2, na1, na2    > invokes MySQL client as admin in slave 1, 2, node 1, 2
     use_all_admin "SQL"   > runs a SQL statement in all nodes as admin
     
-    
 
 Every sandbox has a file named ``sbdescription.json``, containing important information on the sandbox. It is useful to determine where the binaries come from and on which conditions it was installed.
 

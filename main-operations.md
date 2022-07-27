@@ -26,7 +26,7 @@ For example:
 The program doesn't have any dependencies. Everything is included in the binary. Calling *dbdeployer* without arguments or with ``--help`` will show the main help screen.
 
     $ dbdeployer --version
-    dbdeployer version 1.61.0
+    dbdeployer version 1.66.0
     
 
     $ dbdeployer -h
